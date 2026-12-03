@@ -162,7 +162,10 @@ function htmlEscape(str) {
 }
 
 const {
-  exit, stdin, stdout, stderr,
+  exit,
+  stdin,
+  stdout,
+  stderr,
 } = process;
 
 export async function main(

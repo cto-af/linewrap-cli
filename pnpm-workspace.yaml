@@ -1,5 +1,7 @@
 minimumReleaseAgeExclude:
-  - '@cto.af/linebreak@5.0.0'
-  - '@cto.af/linewrap@5.0.0'
-  - '@cto.af/string-width@6.0.0'
-  - minus-h@5.0.0
+  - '@cto.af/linewrap@5.0.2'
+  - '@cto.af/string-width@6.0.2'
+  - minus-h@5.0.1
+overrides:
+  glob: ~15.0.0
+  minimatch: ~11.0.10

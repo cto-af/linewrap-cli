@@ -152,39 +152,69 @@ test('cli', async t => {
 
     // --ellipsis
     let res = await exec(
-      {main, stdin: 'foo'}, '--ellipsis', '=', '--overflow', 'clip', '--width', '2'
+      {main, stdin: 'foo'},
+      '--ellipsis',
+      '=',
+      '--overflow',
+      'clip',
+      '--width',
+      '2'
     );
     assert.equal(res.stdout, 'f=\n');
 
     // --example7
     // × C694 × 002E × 0020 ÷ 0041 × 002E ÷ 0034 × 0020 ÷ BABB ÷
     res = await exec(
-      {main, stdin: '\uC694\u002e\u0020\u0041\u002e\u0034\u0020\uBABB'}, '-w', '1'
+      {main, stdin: '\uC694\u002e\u0020\u0041\u002e\u0034\u0020\uBABB'},
+      '-w',
+      '1'
     );
 
     // --firstCol
     // --indent
     // --outdentFirst
     res = await exec(
-      {main, stdin: 'foo bar baz'}, '-w', '7', '-i', '2', '--outdentFirst', '-c', '0'
+      {main, stdin: 'foo bar baz'},
+      '-w',
+      '7',
+      '-i',
+      '2',
+      '--outdentFirst',
+      '-c',
+      '0'
     );
     assert.equal(res.stdout, 'foo bar\n  baz\n');
 
     // --hyphen
     res = await exec(
-      {main, stdin: 'foo'}, '--hyphen', '=', '--overflow', 'anywhere', '--width', '2'
+      {main, stdin: 'foo'},
+      '--hyphen',
+      '=',
+      '--overflow',
+      'anywhere',
+      '--width',
+      '2'
     );
     assert.equal(res.stdout, 'f=\no=\no\n');
 
     // --indentChar
     res = await exec(
-      {main, stdin: 'foo bar baz'}, '-w', '8', '-i', '2', '--indentChar', '12'
+      {main, stdin: 'foo bar baz'},
+      '-w',
+      '8',
+      '-i',
+      '2',
+      '--indentChar',
+      '12'
     );
     assert.equal(res.stdout, '1212foo\n1212bar\n1212baz\n');
 
     // --indentEmpty
     res = await exec(
-      {main, stdin: ''}, '-i', '2', '--indentEmpty'
+      {main, stdin: ''},
+      '-i',
+      '2',
+      '--indentEmpty'
     );
     assert.equal(res.stdout, '  \n');
 
@@ -194,7 +224,11 @@ test('cli', async t => {
 
     // --newline
     res = await exec(
-      {main, stdin: 'foo bar'}, '--newline', '=', '-w', '1'
+      {main, stdin: 'foo bar'},
+      '--newline',
+      '=',
+      '-w',
+      '1'
     );
     assert.equal(res.stdout, 'foo=bar=');
 
