@@ -32,17 +32,18 @@
     "url": "git+https://github.com/cto-af/linewrap-cli.git"
   },
   "dependencies": {
-    "@cto.af/linewrap": "5.0.0",
-    "minus-h": "5.0.0"
+    "@cto.af/linewrap": "5.0.2",
+    "minus-h": "5.0.1"
   },
   "devDependencies": {
-    "@cto.af/eslint-config": "7.0.3",
-    "@types/node": "^26.6.5",
-    "eslint": "^10.13.0",
+    "@cto.af/eslint-config": "7.0.6",
+    "@cto.af/ncurc": "^0.0.3",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.15.0",
     "eslint-plugin-mocha": "^12.0.2",
     "superc8": "^12.7.0"
   },
-  "packageManager": "pnpm@12.15.0",
+  "packageManager": "pnpm@12.24.0",
   "engines": {
     "node": ">=22"
   }
